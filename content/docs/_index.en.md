@@ -1,5 +1,5 @@
 ---
-title: RibbonUI 1.3 documentation
+title: RibbonUI Documentation
 weight: 1
 ---
 

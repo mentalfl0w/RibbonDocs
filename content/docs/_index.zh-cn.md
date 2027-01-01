@@ -1,5 +1,5 @@
 ---
-title: RibbonUI 1.3 文档
+title: RibbonUI 文档
 weight: 1
 ---
 
