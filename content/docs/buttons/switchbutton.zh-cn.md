@@ -11,8 +11,8 @@ next: docs/buttons/pushbutton
 + 展示：
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonSwitchButton/RSB-light.png" alt="RibbonSwitchButton Light Style" style="width:30%; height:auto;">
-        <img src=" /imgs/RibbonSwitchButton/RSB-dark.png" alt="RibbonSwitchButton Dark Style" style="width:30%; height:auto;">
+        <img src="/imgs/RibbonSwitchButton/RSB-light.png" alt="RibbonSwitchButton Light Style" style="width:30%; height:auto;">
+        <img src="/imgs/RibbonSwitchButton/RSB-dark.png" alt="RibbonSwitchButton Dark Style" style="width:30%; height:auto;">
     </div>
     <p align="center">RibbonSwitchButton Light/Dark Style</p>
 </div>
@@ -109,7 +109,7 @@ RibbonSwitchButton{
 #### 3.1.2 代码预览
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonSwitchButton/RSB-switchWithGrabberText.png" alt="RibbonSwitchButton With Grabber Text" style="width:20%; height:auto;">
+        <img src="/imgs/RibbonSwitchButton/RSB-switchWithGrabberText.png" alt="RibbonSwitchButton With Grabber Text" style="width:20%; height:auto;">
     </div>
     <p align="center">RibbonSwitchButton With Grabber Text</p>
 </div>
@@ -128,7 +128,11 @@ RibbonSwitchButton{
 #### 3.2.2 代码预览
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonSwitchButton/RSB-switchWithoutGrabberText.png" alt="RibbonSwitchButton With Grabber Text" style="width:20%; height:auto;">
+        <img src="/imgs/RibbonSwitchButton/RSB-switchWithoutGrabberText.png" alt="RibbonSwitchButton With Grabber Text" style="width:20%; height:auto;">
     </div>
     <p align="center">RibbonSwitchButton Without Grabber Text</p>
 </div>
+
+## 原生 Widgets
+
+`RibbonUIWidget::RibbonSwitchButton` 继承 `QCheckBox`。用 `setChecked()` 设置状态，连接 `toggled(bool)` 响应变化。

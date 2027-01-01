@@ -114,3 +114,7 @@ RibbonSwitchButton{
     </div>
     <p align="center">RibbonSwitchButton Without Grabber Text</p>
 </div>
+
+## Native Widgets
+
+`RibbonUIWidget::RibbonSwitchButton` inherits `QCheckBox`. Use `setChecked()` and connect `toggled(bool)` to react to changes.

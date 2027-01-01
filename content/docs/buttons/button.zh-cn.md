@@ -11,8 +11,8 @@ next: docs/buttons/switchbutton
 + 展示：
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonButton/RB-light.png" alt="RibbonButton Light Style" style="width:30%; height:auto;">
-        <img src=" /imgs/RibbonButton/RB-dark.png" alt="RibbonButton Dark Style" style="width:30%; height:auto;">
+        <img src="/imgs/RibbonButton/RB-light.png" alt="RibbonButton Light Style" style="width:30%; height:auto;">
+        <img src="/imgs/RibbonButton/RB-dark.png" alt="RibbonButton Dark Style" style="width:30%; height:auto;">
     </div>
     <p align="center">RibbonButton Light/Dark Style</p>
 </div>
@@ -76,7 +76,7 @@ RibbonButton{
 #### 3.1.2 代码预览
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonButton/RB-basicBtn.png" alt="RibbonButton Light Style" style="width:20%; height:auto;">
+        <img src="/imgs/RibbonButton/RB-basicBtn.png" alt="RibbonButton Light Style" style="width:20%; height:auto;">
     </div>
     <p align="center">Basic button</p>
 </div>
@@ -99,7 +99,7 @@ RibbonButton{
 #### 3.2.2 代码预览
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonButton/RB-basicBtnWithIcon.png" alt="RibbonButton Light Style" style="width:30%; height:auto;">
+        <img src="/imgs/RibbonButton/RB-basicBtnWithIcon.png" alt="RibbonButton Light Style" style="width:30%; height:auto;">
     </div>
     <p align="center">Basic button with icon</p>
 </div>
@@ -132,7 +132,11 @@ RibbonButton{
 #### 3.3.2 代码预览
 <div align="center">
     <div align="center">
-        <img src=" /imgs/RibbonButton/RB-iconBtn.png" alt="RibbonButton Light Style" style="width:5%; height:auto;">
+        <img src="/imgs/RibbonButton/RB-iconBtn.png" alt="RibbonButton Light Style" style="width:5%; height:auto;">
     </div>
     <p align="center">Icon button</p>
 </div>
+
+## 原生 Widgets
+
+`RibbonUIWidget::RibbonButton` 继承 `QToolButton`。用 `setDefaultAction()` 绑定现有 QAction。
