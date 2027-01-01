@@ -2,6 +2,7 @@
 linkTitle: RibbonSwitchButton
 title: Switch Button
 type: docs
+weight: 30
 prev: docs/buttons/button
 next: docs/buttons/pushbutton
 ---
@@ -115,6 +116,31 @@ RibbonSwitchButton{
     <p align="center">RibbonSwitchButton Without Grabber Text</p>
 </div>
 
-## Native Widgets
+## 4 Native Widgets
 
-`RibbonUIWidget::RibbonSwitchButton` inherits `QCheckBox`. Use `setChecked()` and connect `toggled(bool)` to react to changes.
+Parent class: `QCheckBox`.
+
+| API | Purpose |
+| --- | --- |
+| `setChecked(bool)` | Whether the control is selected or on. |
+| `setShowGrabberText(bool show)` | Shows text inside the switch thumb. |
+| `setTextOnLeft(bool enabled)` | Places the option label on the left. |
+| `setCheckedColor(QColor color)` | Fill color for the enabled switch state. |
+| `toggled(bool)` | Emitted when the checked state changes. |
+
+[Basic controls in both design previews]({{< relref "/docs/buttons#preview" >}})
+
+### Widget example
+
+```cpp
+#include <RibbonUIWidget/ribbonwidgets.h>
+
+auto *control = new RibbonUIWidget::RibbonSwitchButton(parent);
+control->setText(QObject::tr("Grid"));
+control->setChecked(true);
+control->setShowGrabberText(true);
+```
+
+Use toggled to respond to state changes, including changes made in code.
+
+[QML source](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIQML/qml/Qt6/RibbonSwitchButton.qml) · [Widgets header](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIWidget/include/RibbonUIWidget/ribboncontrols.h)

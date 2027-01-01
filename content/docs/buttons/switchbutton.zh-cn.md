@@ -2,6 +2,7 @@
 linkTitle: RibbonSwitchButton
 title: 开关按钮
 type: docs
+weight: 30
 prev: docs/buttons/button
 next: docs/buttons/pushbutton
 ---
@@ -133,6 +134,31 @@ RibbonSwitchButton{
     <p align="center">RibbonSwitchButton Without Grabber Text</p>
 </div>
 
-## 原生 Widgets
+## 4 原生 Widgets
 
-`RibbonUIWidget::RibbonSwitchButton` 继承 `QCheckBox`。用 `setChecked()` 设置状态，连接 `toggled(bool)` 响应变化。
+父类：`QCheckBox`。
+
+| 接口 | 说明 |
+| --- | --- |
+| `setChecked(bool)` | 是否已选中或开启。 |
+| `setShowGrabberText(bool show)` | 是否在开关滑块上显示文字。 |
+| `setTextOnLeft(bool enabled)` | 把选项标签放在控件左侧。 |
+| `setCheckedColor(QColor color)` | 开关开启时的填充颜色。 |
+| `toggled(bool)` | 选中状态变化时发出。 |
+
+[查看两端基础控件的设计预览]({{< relref "/docs/buttons#preview" >}})
+
+### Widgets 示例
+
+```cpp
+#include <RibbonUIWidget/ribbonwidgets.h>
+
+auto *control = new RibbonUIWidget::RibbonSwitchButton(parent);
+control->setText(QObject::tr("Grid"));
+control->setChecked(true);
+control->setShowGrabberText(true);
+```
+
+用 toggled 响应状态变化，包括由代码触发的变化。
+
+[QML 源码](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIQML/qml/Qt6/RibbonSwitchButton.qml) · [Widgets 头文件](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIWidget/include/RibbonUIWidget/ribboncontrols.h)

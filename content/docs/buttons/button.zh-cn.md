@@ -2,6 +2,7 @@
 linkTitle: RibbonButton
 title: 普通按钮
 type: docs
+weight: 10
 prev: docs/buttons/
 next: docs/buttons/switchbutton
 ---
@@ -137,6 +138,34 @@ RibbonButton{
     <p align="center">Icon button</p>
 </div>
 
-## 原生 Widgets
+## 4 原生 Widgets
 
-`RibbonUIWidget::RibbonButton` 继承 `QToolButton`。用 `setDefaultAction()` 绑定现有 QAction。
+父类：`QToolButton`。
+
+| 接口 | 说明 |
+| --- | --- |
+| `setText(const QString &)` | 界面显示的文字或正文。 |
+| `setIconSource(int glyph)` | 常规图标字形，var 类型的接口还可能接受图片 URL。 |
+| `setIconSourceFilled(int glyph)` | 使用实心样式时所取的备用字形。 |
+| `setShowBg(bool show)` | 是否显示按钮的常态背景。 |
+| `setShowHoveredBg(bool show)` | 是否显示悬停背景。 |
+| `setShowTooltip(bool show)` | 是否启用控件的工具提示。 |
+| `setDefaultAction(QAction *)` | 绑定 QAction，使文字和状态跟随该命令。 |
+| `clicked(bool)` | 点击控件时发出。 |
+
+[查看两端基础控件的设计预览]({{< relref "/docs/buttons#preview" >}})
+
+### Widgets 示例
+
+```cpp
+#include <RibbonUIWidget/ribbonwidgets.h>
+#include <RibbonUICore/ribbonicons.h>
+
+auto *control = new RibbonUIWidget::RibbonButton(parent);
+control->setText(QObject::tr("Save"));
+control->setIconSource(RibbonUICore::codepoint(RibbonUICore::Icon::Save));
+```
+
+原生工具栏按钮可用 setDefaultAction() 与已有 QAction 同步。
+
+[QML 源码](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIQML/qml/Qt6/RibbonButton.qml) · [Widgets 头文件](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIWidget/include/RibbonUIWidget/ribboninputs.h)

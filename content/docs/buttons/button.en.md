@@ -2,6 +2,7 @@
 linkTitle: RibbonButton
 title: Button
 type: docs
+weight: 10
 prev: docs/buttons/
 next: docs/buttons/switchbutton
 ---
@@ -151,6 +152,34 @@ RibbonButton{
     <p align="center">Icon button</p>
 </div>
 
-## Native Widgets
+## 4 Native Widgets
 
-`RibbonUIWidget::RibbonButton` inherits `QToolButton`. Use `setDefaultAction()` to bind an existing QAction.
+Parent class: `QToolButton`.
+
+| API | Purpose |
+| --- | --- |
+| `setText(const QString &)` | Visible label or text content. |
+| `setIconSource(int glyph)` | Regular icon glyph; APIs typed as var may also accept an image URL. |
+| `setIconSourceFilled(int glyph)` | Alternate glyph used when a filled icon is requested. |
+| `setShowBg(bool show)` | Shows the regular button background. |
+| `setShowHoveredBg(bool show)` | Shows the background when hovered. |
+| `setShowTooltip(bool show)` | Enables the component's tooltip. |
+| `setDefaultAction(QAction *)` | Binds a QAction so its label and state follow the command. |
+| `clicked(bool)` | Emitted when the control is clicked. |
+
+[Basic controls in both design previews]({{< relref "/docs/buttons#preview" >}})
+
+### Widget example
+
+```cpp
+#include <RibbonUIWidget/ribbonwidgets.h>
+#include <RibbonUICore/ribbonicons.h>
+
+auto *control = new RibbonUIWidget::RibbonButton(parent);
+control->setText(QObject::tr("Save"));
+control->setIconSource(RibbonUICore::codepoint(RibbonUICore::Icon::Save));
+```
+
+Use setDefaultAction() to keep a native toolbar button synchronized with a QAction.
+
+[QML source](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIQML/qml/Qt6/RibbonButton.qml) · [Widgets header](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIWidget/include/RibbonUIWidget/ribboninputs.h)

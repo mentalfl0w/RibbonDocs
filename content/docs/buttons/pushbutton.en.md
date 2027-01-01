@@ -2,6 +2,7 @@
 linkTitle: RibbonPushButton
 title: Push Button
 type: docs
+weight: 20
 ---
 
 ## 1 Overview
@@ -27,6 +28,8 @@ type: docs
 
 Add a `RibbonMenuItem` to show the secondary menu button. With keyboard focus, **Space** and **Enter** trigger the primary action. **Down**, **Alt+Down**, and **F4** open the menu.
 
+## 3 Example code
+
 ```qml
 import RibbonUI
 
@@ -41,6 +44,29 @@ RibbonPushButton {
 }
 ```
 
-## Native Widgets
+## 4 Native Widgets
 
-Create a `RibbonUIWidget::RibbonPushButton`, connect its inherited `clicked` signal, and add secondary actions using `ribbonMenu()->addAction(...)`.
+Parent class: `RibbonButton`.
+
+| API | Purpose |
+| --- | --- |
+| `setText(const QString &)` | Visible label or text content. |
+| `ribbonMenu()` | Returns the native menu for secondary actions. |
+| `openMenu()` | Opens the secondary actions menu. |
+| `clicked(bool)` | Emitted when the control is clicked. |
+
+[Basic controls in both design previews]({{< relref "/docs/buttons#preview" >}})
+
+### Widget example
+
+```cpp
+#include <RibbonUIWidget/ribbonwidgets.h>
+
+auto *control = new RibbonUIWidget::RibbonPushButton(parent);
+control->setText(QObject::tr("Export"));
+control->ribbonMenu()->addAction(QObject::tr("Export as PDF"));
+```
+
+The primary action and menu actions have separate signal connections.
+
+[QML source](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIQML/qml/Qt6/RibbonPushButton.qml) · [Widgets header](https://github.com/mentalfl0w/RibbonUI/blob/v1.3.0/src/RibbonUIWidget/include/RibbonUIWidget/ribboninputs.h)
